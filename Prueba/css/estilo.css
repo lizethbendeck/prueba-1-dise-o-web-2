@@ -1,0 +1,140 @@
+:root {
+    --color-general: #383838;
+    --color-titulos: #222;
+    --fondo-negro: #262728;
+    --fondo-rosado: #fee9da;
+    --color-gris: #c6c6c6;
+    --fuente-contenido: 'Didact Gothic', sans-serif;
+    --fuente-titulos: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--fuente-contenido);
+    color: var(--color-general);
+    margin: 0;
+}
+
+
+header {
+    background-color: var(--fondo-negro);
+}
+.navbar .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+.navbar .nav-link:hover {
+    color: var(--fondo-rosado) !important;
+}
+
+
+.hero {
+    background-color: var(--fondo-negro);
+    color: white;
+}
+.hero-texto h1 {
+    font-family: var(--fuente-titulos);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.hero-texto p {
+    margin: 20px 0;
+}
+.hero-texto .btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+
+.trendy-texto h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.trendy-texto .enlace {
+    color: var(--color-general);
+    text-decoration: underline;
+}
+.trendy-texto .enlace:hover {
+    color: var(--color-titulos);
+}
+
+.servicios h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.servicio {
+    position: relative;
+    margin-bottom: 20px;
+}
+.servicio img {
+    width: 100%;
+    display: block;
+}
+.servicio span {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    border-radius: 2px;
+}
+
+.productos {
+    background-color: var(--fondo-rosado);
+}
+.productos-texto h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.productos-texto .enlace {
+    color: var(--color-general);
+    text-decoration: underline;
+}
+.productos-texto .enlace:hover {
+    color: var(--color-titulos);
+}
+
+.testimonios {
+    background-color: white; 
+}
+
+
+.testimonio-img-container {
+    height: 50vh; 
+    overflow: hidden;
+    position: relative;
+}
+
+
+.testimonio-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+}
+
+.testimonio .cita {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+.testimonio .autor {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.testimonio .rol {
+    font-size: 0.9rem;
+    margin: 0;
+}
+.footer {
+    background-color: var(--fondo-negro);
+    color: white;
+    font-size: 0.9rem;
+}
+
+i {
+    padding: 10px;
+}
